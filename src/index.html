@@ -1,381 +1,515 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta
-    name="viewport"
-    content="width=device-width, user-scalable=no"
-  />
-  <meta
-    http-equiv="X-UA-Compatible"
-    content="ie=edge"
-  />
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/@a1rth/css-normalize/normalize.css"
-  />
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-  />
-  <link
-    rel="stylesheet"
-    href="./styles/index.css"
-  />
-  <title>Focus Studio | Home</title>
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-  <script
-    src="./scripts/index.js"
-    type="module"
-  ></script>
-</head>
-<body>
-<header class="header">
-  <div class="header__inner container">
-    <div
-      class="header__top"
-      data-js--menu-overlay
-    >
-      <nav class="header__menu">
-        <button
-          class="header__menu-btn"
-          type="button"
-          data-js-menu-burger-button
-        >
-          <span></span>
-        </button>
-        <ul
-          class="header__menu-list"
-          data-js-menu-list
-        >
-          <li class="header__menu-item">
-            <a
-              class="header__menu-link"
-              href="/"
-            > ABOUT STUDIO
-            </a>
-          </li>
-          <li class="header__menu-item">
-            <a
-              class="header__menu-link"
-              href="/prices"
-            > PRICES
-            </a>
-          </li>
-          <li class="header__menu-item">
-            <a
-              class="header__menu-link"
-              href="/projects"
-            > PROJECTS
-            </a>
-          </li>
-          <li class="header__menu-item">
-            <a
-              class="header__menu-link"
-              href="/contacts"
-            > CONTACTS
-            </a>
-          </li>
-          <li class="header__menu-item">
-        </ul>
-      </nav>
-      <a
-        class="header__logo logo"
-        href="/"
-      >
-        <img
-          class="header__logo-image"
-          src="./images/logo.svg"
-          alt=""
-          width="144"
-          height="23"
-          loading="eager"
-        />
-      </a>
-      <a
-        class="header__phone"
-        href="tel:+380682554585"
-      >
-        <img
-          class="header__phone-icon"
-          src="./images/icons/phone.svg"
-          alt=""
-          width="20"
-          height="20"
-          loading="lazy"
-        />
-        <span>+38 (068) 255 45 85</span>
-      </a>
-    </div>
-    <div class="header__body">
-      <h1 class="header__body-title">Architecture that shapes space</h1>
-      <div class="header__body-description">
-        <p>
-          We create innovative and aesthetically refined spaces where
-          comfort and functionality merge with contemporary design.
-        </p>
-      </div>
-      <a
-        class="header__body-button button"
-        href="#"
-      > Submit a request
-      </a>
-    </div>
-  </div>
-</header>
-<section class="section services">
-  <div class="services__inner container">
-    <h2 class="services__title section__title">Our Services</h2>
-    <ul class="services__list">
-      <li class="services__list-item">
-        <p class="services__list-item-title">Architectural Design</p>
-        <div class="services__list-item-description">We will design your home personally for you, combining ergonomics and beauty, guided by a designer’s vision of space.</div>
-      </li>
-      <li class="services__list-item">
-        <p class="services__list-item-title">Interior Design</p>
-        <div class="services__list-item-description">We will design an exclusive interior design taking into account your wishes and our objectives.</div>
-      </li>
-      <li class="services__list-item">
-        <p class="services__list-item-title">Architectural supervision</p>
-        <div class="services__list-item-description">We oversee the implementation of our projects from concept to realization</div>
-      </li>
-      <li class="services__list-item">
-        <p class="services__list-item-title">Turnkey Projects</p>
-        <div class="services__list-item-description">We handle everything from concept development to project completion, so you don’t have to worry about a thing.</div>
-      </li>
-    </ul>
-  </div>
-</section>
-<section class="section projects">
-  <div class="projects__inner container">
-    <h2 class="projects__title section__title">Our Projects</h2>
-    <div
-      class="slider"
-      data-js-slider
-    >
-      <div
-        class="slider__swiper swiper"
-        data-js-slider-swiper
-      >
-        <ul class="slider__list swiper-wrapper">
-          <li class="slider__item swiper-slide">
-            <img
-              class="slider__item-image"
-              src="./images/slider/1.jpg"
-              alt=""
-              width="520"
-              height="377"
-              loading="lazy"
-            />
-            <h3 class="slider__item-title">Apartment 55.6 m²</h3>
-            <div class="slider__item-subtitle">For a young couple of lawyers</div>
-            <div class="slider__item-description">
-              <p>The main idea of this interior is to create a bright, light, and cozy space. Warm colors and soft lines are used throughout the design to evoke a sense of calm and harmony.</p>
-            </div>
-            <a
-              class="button slider__item-button"
-              href="#"
-            >
-              More
-            </a>
-          </li>
-          <li class="slider__item swiper-slide">
-            <img
-              class="slider__item-image"
-              src="./images/slider/2.jpg"
-              alt=""
-              width="520"
-              height="377"
-              loading="lazy"
-            />
-            <h3 class="slider__item-title">The house</h3>
-            <div class="slider__item-subtitle">For a family of doctorss</div>
-            <div class="slider__item-description">
-              <p>A comfortable space for the homeowners is ensured through proper organization and planning of the house. The open terrace seamlessly connects the pool, kitchen, and living areas.</p>
-            </div>
-            <a
-              class="button slider__item-button"
-              href="#"
-            >
-              More
-            </a>
-          </li>
-          <li class="slider__item swiper-slide">
-            <img
-              class="slider__item-image"
-              src="./images/slider/3.jpg"
-              alt=""
-              width="520"
-              height="377"
-              loading="lazy"
-            />
-            <h3 class="slider__item-title">Country House</h3>
-            <div class="slider__item-subtitle">For a family of entrepreneurs</div>
-            <div class="slider__item-description">
-              <p>During the project development, a layout was created featuring an open kitchen-living area with a centrally placed fireplace that serves as a spatial divider.</p>
-            </div>
-            <a
-              class="button slider__item-button"
-              href="#"
-            >
-              More
-            </a>
-          </li>
-          <li class="slider__item swiper-slide">
-            <img
-              class="slider__item-image"
-              src="./images/slider/1.jpg"
-              alt=""
-              width="520"
-              height="377"
-              loading="lazy"
-            />
-            <h3 class="slider__item-title">Apartment 55.6 m²</h3>
-            <div class="slider__item-subtitle">For a young couple of lawyers</div>
-            <div class="slider__item-description">
-              <p>The main idea of this interior is to create a bright, light, and cozy space. Warm colors and soft lines are used throughout the design to evoke a sense of calm and harmony.</p>
-            </div>
-            <a
-              class="button slider__item-button"
-              href="#"
-            >
-              More
-            </a>
-          </li>
-          <li class="slider__item swiper-slide">
-            <img
-              class="slider__item-image"
-              src="./images/slider/2.jpg"
-              alt=""
-              width="520"
-              height="377"
-              loading="lazy"
-            />
-            <h3 class="slider__item-title">The house</h3>
-            <div class="slider__item-subtitle">For a family of doctorss</div>
-            <div class="slider__item-description">
-              <p>A comfortable space for the homeowners is ensured through proper organization and planning of the house. The open terrace seamlessly connects the pool, kitchen, and living areas.</p>
-            </div>
-            <a
-              class="button slider__item-button"
-              href="#"
-            >
-              More
-            </a>
-          </li>
-          <li class="slider__item swiper-slide">
-            <img
-              class="slider__item-image"
-              src="./images/slider/3.jpg"
-              alt=""
-              width="520"
-              height="377"
-              loading="lazy"
-            />
-            <h3 class="slider__item-title">Country House</h3>
-            <div class="slider__item-subtitle">For a family of entrepreneurs</div>
-            <div class="slider__item-description">
-              <p>During the project development, a layout was created featuring an open kitchen-living area with a centrally placed fireplace that serves as a spatial divider.</p>
-            </div>
-            <a
-              class="button slider__item-button"
-              href="#"
-            >
-              More
-            </a>
-          </li>
-          <li class="slider__item swiper-slide">
-            <img
-              class="slider__item-image"
-              src="./images/slider/1.jpg"
-              alt=""
-              width="520"
-              height="377"
-              loading="lazy"
-            />
-            <h3 class="slider__item-title">Apartment 55.6 m²</h3>
-            <div class="slider__item-subtitle">For a young couple of lawyers</div>
-            <div class="slider__item-description">
-              <p>The main idea of this interior is to create a bright, light, and cozy space. Warm colors and soft lines are used throughout the design to evoke a sense of calm and harmony.</p>
-            </div>
-            <a
-              class="button slider__item-button"
-              href="#"
-            >
-              More
-            </a>
-          </li>
-          <li class="slider__item swiper-slide">
-            <img
-              class="slider__item-image"
-              src="./images/slider/2.jpg"
-              alt=""
-              width="520"
-              height="377"
-              loading="lazy"
-            />
-            <h3 class="slider__item-title">The house</h3>
-            <div class="slider__item-subtitle">For a family of doctorss</div>
-            <div class="slider__item-description">
-              <p>A comfortable space for the homeowners is ensured through proper organization and planning of the house. The open terrace seamlessly connects the pool, kitchen, and living areas.</p>
-            </div>
-            <a
-              class="button slider__item-button"
-              href="#"
-            >
-              More
-            </a>
-          </li>
-          <li class="slider__item swiper-slide">
-            <img
-              class="slider__item-image"
-              src="./images/slider/3.jpg"
-              alt=""
-              width="520"
-              height="377"
-              loading="lazy"
-            />
-            <h3 class="slider__item-title">Country House</h3>
-            <div class="slider__item-subtitle">For a family of entrepreneurs</div>
-            <div class="slider__item-description">
-              <p>During the project development, a layout was created featuring an open kitchen-living area with a centrally placed fireplace that serves as a spatial divider.</p>
-            </div>
-            <a
-              class="button slider__item-button"
-              href="#"
-            >
-              More
-            </a>
-          </li>
-        </ul>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no"
+    />
+    <meta
+      http-equiv="X-UA-Compatible"
+      content="ie=edge"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@a1rth/css-normalize/normalize.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="./styles/index.css"
+    />
+    <title>Focus Studio | Home</title>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script
+      src="./scripts/index.js"
+      type="module"
+    ></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner container">
         <div
-          class="slider__arrow slider__arrow-prev"
-          data-js-slider-previous-button
+          class="header__top"
+          data-js--menu-overlay
         >
-          <img
-            src="./images/icons/arrow-left.svg"
-            alt=""
-            width=""
-            height=""
-            loading="lazy"
-          />
+          <nav class="header__menu">
+            <button
+              class="header__menu-btn"
+              type="button"
+              data-js-menu-burger-button
+            >
+              <span></span>
+            </button>
+            <ul
+              class="header__menu-list"
+              data-js-menu-list
+            >
+              <li class="header__menu-item">
+                <a
+                  class="header__menu-link"
+                  href="/"
+                >
+                  ABOUT STUDIO
+                </a>
+              </li>
+              <li class="header__menu-item">
+                <a
+                  class="header__menu-link"
+                  href="/prices"
+                >
+                  PRICES
+                </a>
+              </li>
+              <li class="header__menu-item">
+                <a
+                  class="header__menu-link"
+                  href="/projects"
+                >
+                  PROJECTS
+                </a>
+              </li>
+              <li class="header__menu-item">
+                <a
+                  class="header__menu-link"
+                  href="/contacts"
+                >
+                  CONTACTS
+                </a>
+              </li>
+              <li class="header__menu-item"></li>
+            </ul>
+          </nav>
+          <a
+            class="header__logo logo"
+            href="/"
+          >
+            <img
+              class="header__logo-image"
+              src="./images/logo.svg"
+              alt=""
+              width="144"
+              height="23"
+              loading="eager"
+            />
+          </a>
+          <a
+            class="header__phone"
+            href="tel:+380682554585"
+          >
+            <img
+              class="header__phone-icon"
+              src="./images/icons/phone.svg"
+              alt=""
+              width="20"
+              height="20"
+              loading="lazy"
+            />
+            <span>+38 (068) 255 45 85</span>
+          </a>
         </div>
-        <div
-          class="slider__arrow slider__arrow-next"
-          data-js-slider-next-button
-        >
-          <img
-            src="./images/icons/arrow-right.svg"
-            alt=""
-            width="60"
-            height="1"
-            loading="lazy"
-          />
+        <div class="header__body">
+          <h1 class="header__body-title">Architecture that shapes space</h1>
+          <div class="header__body-description">
+            <p>
+              We create innovative and aesthetically refined spaces where
+              comfort and functionality merge with contemporary design.
+            </p>
+          </div>
+          <a
+            class="header__body-button button"
+            href="#"
+          >
+            Submit a request
+          </a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-</body>
+    </header>
+    <section class="section services">
+      <div class="services__inner container">
+        <h2 class="services__title section__title">Our Services</h2>
+        <ul class="services__list">
+          <li class="services__list-item">
+            <p class="services__list-item-title">Architectural Design</p>
+            <div class="services__list-item-description">
+              We will design your home personally for you, combining ergonomics
+              and beauty, guided by a designer’s vision of space.
+            </div>
+          </li>
+          <li class="services__list-item">
+            <p class="services__list-item-title">Interior Design</p>
+            <div class="services__list-item-description">
+              We will design an exclusive interior design taking into account
+              your wishes and our objectives.
+            </div>
+          </li>
+          <li class="services__list-item">
+            <p class="services__list-item-title">Architectural supervision</p>
+            <div class="services__list-item-description">
+              We oversee the implementation of our projects from concept to
+              realization
+            </div>
+          </li>
+          <li class="services__list-item">
+            <p class="services__list-item-title">Turnkey Projects</p>
+            <div class="services__list-item-description">
+              We handle everything from concept development to project
+              completion, so you don’t have to worry about a thing.
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="section projects">
+      <div class="projects__inner container">
+        <h2 class="projects__title section__title">Our Projects</h2>
+        <div
+          class="slider"
+          data-js-slider
+        >
+          <div
+            class="slider__swiper swiper"
+            data-js-slider-swiper
+          >
+            <ul class="slider__list swiper-wrapper">
+              <li class="slider__item swiper-slide">
+                <img
+                  class="slider__item-image"
+                  src="./images/slider/1.jpg"
+                  alt=""
+                  width="520"
+                  height="377"
+                  loading="lazy"
+                />
+                <h3 class="slider__item-title">Apartment 55.6 m²</h3>
+                <div class="slider__item-subtitle">
+                  For a young couple of lawyers
+                </div>
+                <div class="slider__item-description">
+                  <p>
+                    The main idea of this interior is to create a bright, light,
+                    and cozy space. Warm colors and soft lines are used
+                    throughout the design to evoke a sense of calm and harmony.
+                  </p>
+                </div>
+                <a
+                  class="button slider__item-button"
+                  href="#"
+                >
+                  More
+                </a>
+              </li>
+              <li class="slider__item swiper-slide">
+                <img
+                  class="slider__item-image"
+                  src="./images/slider/2.jpg"
+                  alt=""
+                  width="520"
+                  height="377"
+                  loading="lazy"
+                />
+                <h3 class="slider__item-title">The house</h3>
+                <div class="slider__item-subtitle">
+                  For a family of doctorss
+                </div>
+                <div class="slider__item-description">
+                  <p>
+                    A comfortable space for the homeowners is ensured through
+                    proper organization and planning of the house. The open
+                    terrace seamlessly connects the pool, kitchen, and living
+                    areas.
+                  </p>
+                </div>
+                <a
+                  class="button slider__item-button"
+                  href="#"
+                >
+                  More
+                </a>
+              </li>
+              <li class="slider__item swiper-slide">
+                <img
+                  class="slider__item-image"
+                  src="./images/slider/3.jpg"
+                  alt=""
+                  width="520"
+                  height="377"
+                  loading="lazy"
+                />
+                <h3 class="slider__item-title">Country House</h3>
+                <div class="slider__item-subtitle">
+                  For a family of entrepreneurs
+                </div>
+                <div class="slider__item-description">
+                  <p>
+                    During the project development, a layout was created
+                    featuring an open kitchen-living area with a centrally
+                    placed fireplace that serves as a spatial divider.
+                  </p>
+                </div>
+                <a
+                  class="button slider__item-button"
+                  href="#"
+                >
+                  More
+                </a>
+              </li>
+              <li class="slider__item swiper-slide">
+                <img
+                  class="slider__item-image"
+                  src="./images/slider/1.jpg"
+                  alt=""
+                  width="520"
+                  height="377"
+                  loading="lazy"
+                />
+                <h3 class="slider__item-title">Apartment 55.6 m²</h3>
+                <div class="slider__item-subtitle">
+                  For a young couple of lawyers
+                </div>
+                <div class="slider__item-description">
+                  <p>
+                    The main idea of this interior is to create a bright, light,
+                    and cozy space. Warm colors and soft lines are used
+                    throughout the design to evoke a sense of calm and harmony.
+                  </p>
+                </div>
+                <a
+                  class="button slider__item-button"
+                  href="#"
+                >
+                  More
+                </a>
+              </li>
+              <li class="slider__item swiper-slide">
+                <img
+                  class="slider__item-image"
+                  src="./images/slider/2.jpg"
+                  alt=""
+                  width="520"
+                  height="377"
+                  loading="lazy"
+                />
+                <h3 class="slider__item-title">The house</h3>
+                <div class="slider__item-subtitle">
+                  For a family of doctorss
+                </div>
+                <div class="slider__item-description">
+                  <p>
+                    A comfortable space for the homeowners is ensured through
+                    proper organization and planning of the house. The open
+                    terrace seamlessly connects the pool, kitchen, and living
+                    areas.
+                  </p>
+                </div>
+                <a
+                  class="button slider__item-button"
+                  href="#"
+                >
+                  More
+                </a>
+              </li>
+              <li class="slider__item swiper-slide">
+                <img
+                  class="slider__item-image"
+                  src="./images/slider/3.jpg"
+                  alt=""
+                  width="520"
+                  height="377"
+                  loading="lazy"
+                />
+                <h3 class="slider__item-title">Country House</h3>
+                <div class="slider__item-subtitle">
+                  For a family of entrepreneurs
+                </div>
+                <div class="slider__item-description">
+                  <p>
+                    During the project development, a layout was created
+                    featuring an open kitchen-living area with a centrally
+                    placed fireplace that serves as a spatial divider.
+                  </p>
+                </div>
+                <a
+                  class="button slider__item-button"
+                  href="#"
+                >
+                  More
+                </a>
+              </li>
+              <li class="slider__item swiper-slide">
+                <img
+                  class="slider__item-image"
+                  src="./images/slider/1.jpg"
+                  alt=""
+                  width="520"
+                  height="377"
+                  loading="lazy"
+                />
+                <h3 class="slider__item-title">Apartment 55.6 m²</h3>
+                <div class="slider__item-subtitle">
+                  For a young couple of lawyers
+                </div>
+                <div class="slider__item-description">
+                  <p>
+                    The main idea of this interior is to create a bright, light,
+                    and cozy space. Warm colors and soft lines are used
+                    throughout the design to evoke a sense of calm and harmony.
+                  </p>
+                </div>
+                <a
+                  class="button slider__item-button"
+                  href="#"
+                >
+                  More
+                </a>
+              </li>
+              <li class="slider__item swiper-slide">
+                <img
+                  class="slider__item-image"
+                  src="./images/slider/2.jpg"
+                  alt=""
+                  width="520"
+                  height="377"
+                  loading="lazy"
+                />
+                <h3 class="slider__item-title">The house</h3>
+                <div class="slider__item-subtitle">
+                  For a family of doctorss
+                </div>
+                <div class="slider__item-description">
+                  <p>
+                    A comfortable space for the homeowners is ensured through
+                    proper organization and planning of the house. The open
+                    terrace seamlessly connects the pool, kitchen, and living
+                    areas.
+                  </p>
+                </div>
+                <a
+                  class="button slider__item-button"
+                  href="#"
+                >
+                  More
+                </a>
+              </li>
+              <li class="slider__item swiper-slide">
+                <img
+                  class="slider__item-image"
+                  src="./images/slider/3.jpg"
+                  alt=""
+                  width="520"
+                  height="377"
+                  loading="lazy"
+                />
+                <h3 class="slider__item-title">Country House</h3>
+                <div class="slider__item-subtitle">
+                  For a family of entrepreneurs
+                </div>
+                <div class="slider__item-description">
+                  <p>
+                    During the project development, a layout was created
+                    featuring an open kitchen-living area with a centrally
+                    placed fireplace that serves as a spatial divider.
+                  </p>
+                </div>
+                <a
+                  class="button slider__item-button"
+                  href="#"
+                >
+                  More
+                </a>
+              </li>
+            </ul>
+            <div
+              class="slider__arrow slider__arrow-prev"
+              data-js-slider-previous-button
+            >
+              <img
+                src="./images/icons/arrow-left.svg"
+                alt=""
+                width=""
+                height=""
+                loading="lazy"
+              />
+            </div>
+            <div
+              class="slider__arrow slider__arrow-next"
+              data-js-slider-next-button
+            >
+              <img
+                src="./images/icons/arrow-right.svg"
+                alt=""
+                width="60"
+                height="1"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section get-catalog">
+      <div class="get-catalog__inner container">
+        <h2 class="get-catalog__title section__title">
+          Get a catalog of our projects
+        </h2>
+        <div class="get-catalog__body">
+          <picture class="get-catalog__image">
+            <source
+              srcset="./images/get-catalog/get-catalog.avif"
+              type="image/avif"
+            />
+            <source
+              srcset="./images/get-catalog/get-catalog.webp"
+              type="image/webp"
+            />
+            <img
+              src="./images/get-catalog/get-catalog.jpg"
+              alt=""
+              width="820"
+              height="458"
+              loading="lazy"
+            />
+          </picture>
+          <form
+            action=""
+            class="get-catalog__form"
+          >
+            <h3 class="get-catalog__form-title">
+              Leave your email to receive our project catalog
+            </h3>
+            <div class="get-catalog__form-description">
+              <p>
+                The catalog will help you choose a style and plan your layout.
+              </p>
+            </div>
+            <input
+              class="get-catalog__form-input"
+              type="text"
+              type="email"
+              placeholder="Enter your email"
+              required
+            />
+            <label
+              for="personal-data"
+              class="get-catalog__form-label"
+            >
+              <input
+                id="personal-data"
+                type="checkbox"
+                required
+              />
+              <span class="get-catalog__form-checkbox"></span>
+              I agree to the processing of personal data
+            </label>
+            <button class="button get-catalog__form-button">
+              Get the catalog
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </body>
 </html>
